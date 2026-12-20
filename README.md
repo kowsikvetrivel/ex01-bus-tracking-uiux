@@ -24,5 +24,7 @@ A mobile app design for tracking buses live, viewing arrival times and planning 
 
 Bus numbers, routes and times are sample data.
 
+**Lab record:** [Ex01_Bus_Tracking_UIUX.pdf](Ex01_Bus_Tracking_UIUX.pdf)
+
 ---
 25ITC11 Web Frameworks lab, Experiment 1
